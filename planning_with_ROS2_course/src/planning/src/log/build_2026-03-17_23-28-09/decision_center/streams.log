@@ -1,0 +1,7 @@
+[0.023s] Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/decision_center': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/decision_center -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/decision_center
+[0.049s] -- Configuring incomplete, errors occurred!
+[0.049s] [31mCMake Error at CMakeLists.txt:20 (ament_target_dependencies):
+[0.049s]   Unknown CMake command "ament_target_dependencies".
+[0.049s] 
+[0.049s] [0m
+[0.057s] Invoked command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/decision_center' returned '1': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/decision_center -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/decision_center

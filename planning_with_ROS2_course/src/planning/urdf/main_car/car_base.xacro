@@ -1,0 +1,46 @@
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="main_car">
+	<!-- Car size -->
+	<xacro:property name="car_length" value="3.0" />
+	<xacro:property name="car_width" value="1.5" />
+	<xacro:property name="car_height" value="0.6" />
+
+	<!-- Distance against ground -->
+	<xacro:property name="ground_height" value="0.2" />
+
+	<!-- Including subcomponents which can use the parent file after defining the parameters. -->
+	<xacro:include filename="car_wheels.xacro"/>
+
+	<!-- Color -->
+	<material name="yellow">
+		<color rgba="0.9 0.6 0.0 0.7"/>
+	</material>
+
+	<!-- Root coordinates -->
+	<link name="map"/>
+
+	<!-- Projection point of the chassis onto the map -->
+	<link name="base_footprint"/>
+
+	<!-- Chassis -->
+	<link name="base_link">
+		<visual>
+			<geometry>
+				<box size="${car_length} ${car_width} ${car_height}"/>
+			</geometry>
+			<material name="yellow"/>
+		</visual>
+	</link>
+
+	<!-- Projection point associated to the map -->
+	<joint name="footprint_to_map" type="fixed">
+		<parent link="map"/>
+		<child link="base_footprint"/>
+	</joint>
+
+	<!-- Chassis associated to the projection point -->
+	<joint name="base_to_footprint" type="fixed">
+		<parent link="base_footprint"/>
+		<child link="base_link"/>	
+		<origin xyz="0 0 ${car_height / 2.0 + ground_height}"/>
+	</joint>
+</robot>	

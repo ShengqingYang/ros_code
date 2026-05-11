@@ -1,0 +1,6 @@
+[0.023s] Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/global_planner': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/global_planner -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/global_planner
+[0.053s] -- Configuring incomplete, errors occurred!
+[0.061s] [31mCMake Error at CMakeLists.txt:32 (ament_target_dependencies):
+[0.062s]   Unknown CMake command "ament_target_dependencies".
+[0.062s] 
+[0.062s] [0m

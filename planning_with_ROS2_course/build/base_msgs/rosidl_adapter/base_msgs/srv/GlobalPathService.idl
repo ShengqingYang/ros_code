@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from base_msgs/srv/GlobalPathService.srv
+// generated code does not contain a copyright notice
+
+#include "base_msgs/msg/PNCMap.idl"
+#include "nav_msgs/msg/Path.idl"
+
+module base_msgs {
+  module srv {
+    @verbatim (language="comment", text=
+      "Global planning service")
+    struct GlobalPathService_Request {
+      @verbatim (language="comment", text=
+        "Request 1: Type of global planning")
+      int32 global_planner_type;
+
+      @verbatim (language="comment", text=
+        "Request 2: Map")
+      base_msgs::msg::PNCMap pnc_map;
+    };
+    struct GlobalPathService_Response {
+      @verbatim (language="comment", text=
+        "Response: Global path")
+      nav_msgs::msg::Path global_path;
+    };
+  };
+};

@@ -1,0 +1,656 @@
+[0.008s] Invoking command in '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs
+[0.057s] -- The C compiler identification is GNU 13.3.0
+[0.099s] -- The CXX compiler identification is GNU 13.3.0
+[0.112s] -- Detecting C compiler ABI info
+[0.187s] -- Detecting C compiler ABI info - done
+[0.197s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.197s] -- Detecting C compile features
+[0.198s] -- Detecting C compile features - done
+[0.206s] -- Detecting CXX compiler ABI info
+[0.283s] -- Detecting CXX compiler ABI info - done
+[0.290s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.290s] -- Detecting CXX compile features
+[0.290s] -- Detecting CXX compile features - done
+[0.292s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.426s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.522s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.529s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.572s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.603s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.605s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[0.685s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[1.249s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.712s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.300s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.305s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.425s] -- Found PythonExtra: /usr/bin/python3  
+[3.371s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.440s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.462s] -- Added test 'lint_cmake' to check CMake code style
+[3.462s] -- Added test 'xmllint' to check XML markup files
+[3.464s] -- Configuring done (3.4s)
+[3.523s] -- Generating done (0.0s)
+[3.545s] -- Build files have been written to: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs
+[3.555s] Invoked command in '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs
+[3.556s] Invoking command in '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs -- -j28 -l28
+[3.606s] [  0%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.613s] [  0%] Built target ament_cmake_python_copy_base_msgs
+[3.793s] running egg_info
+[3.794s] creating base_msgs.egg-info
+[3.815s] writing base_msgs.egg-info/PKG-INFO
+[3.815s] writing dependency_links to base_msgs.egg-info/dependency_links.txt
+[3.816s] writing top-level names to base_msgs.egg-info/top_level.txt
+[3.816s] writing manifest file 'base_msgs.egg-info/SOURCES.txt'
+[3.868s] reading manifest file 'base_msgs.egg-info/SOURCES.txt'
+[3.868s] writing manifest file 'base_msgs.egg-info/SOURCES.txt'
+[3.889s] [  0%] Built target ament_cmake_python_build_base_msgs_egg
+[4.159s] [  0%] Built target base_msgs__rosidl_generator_type_description
+[4.169s] [  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.175s] [  0%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.989s] [  0%] Built target base_msgs__cpp
+[5.159s] [  1%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/pnc_map__description.c.o[0m
+[5.159s] [  5%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/srv/detail/pnc_map_service__description.c.o[0m
+[5.159s] [  5%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/srv/detail/global_path_service__description.c.o[0m
+[5.159s] [  6%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/srv/detail/pnc_map_service__type_support.c.o[0m
+[5.159s] [  6%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/referline_point__functions.c.o[0m
+[5.159s] [  5%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/srv/detail/global_path_service__functions.c.o[0m
+[5.159s] [  7%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/srv/detail/pnc_map_service__functions.c.o[0m
+[5.159s] [  7%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/pnc_map__type_support.c.o[0m
+[5.159s] [  7%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/referline__description.c.o[0m
+[5.160s] [  8%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/referline_point__description.c.o[0m
+[5.160s] [  9%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/referline__functions.c.o[0m
+[5.160s] [ 10%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/pnc_map__functions.c.o[0m
+[5.160s] [  3%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/srv/detail/global_path_service__type_support.c.o[0m
+[5.160s] [ 11%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_path_point__type_support.c.o[0m
+[5.160s] [ 11%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/referline__type_support.c.o[0m
+[5.160s] [ 12%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_path__description.c.o[0m
+[5.160s] [ 13%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_path__type_support.c.o[0m
+[5.160s] [ 13%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_path__functions.c.o[0m
+[5.160s] [ 13%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_path_point__functions.c.o[0m
+[5.160s] [ 14%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_speeds_point__functions.c.o[0m
+[5.160s] [  3%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/referline_point__type_support.c.o[0m
+[5.160s] [ 14%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_path_point__description.c.o[0m
+[5.160s] [ 15%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_speeds_point__description.c.o[0m
+[5.161s] [ 16%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_speeds_point__type_support.c.o[0m
+[5.162s] [ 16%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_speeds__functions.c.o[0m
+[5.163s] [ 17%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_speeds__description.c.o[0m
+[5.164s] [ 19%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_trajectory_point__description.c.o[0m
+[5.165s] [ 19%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_speeds__type_support.c.o[0m
+[5.210s] [ 19%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_trajectory_point__functions.c.o[0m
+[5.212s] [ 20%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_trajectory_point__type_support.c.o[0m
+[5.212s] [ 21%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_trajectory__description.c.o[0m
+[5.216s] [ 21%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_trajectory__functions.c.o[0m
+[5.224s] [ 21%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/obs_info__functions.c.o[0m
+[5.229s] [ 22%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/local_trajectory__type_support.c.o[0m
+[5.230s] [ 23%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/obs_info__description.c.o[0m
+[5.232s] [ 24%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/obs_info__type_support.c.o[0m
+[5.235s] [ 25%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/plot_info__functions.c.o[0m
+[5.238s] [ 25%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/plot_info__description.c.o[0m
+[5.243s] [ 26%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_c.dir/rosidl_generator_c/base_msgs/msg/detail/plot_info__type_support.c.o[0m
+[5.366s] [ 26%] [32m[1mLinking C shared library libbase_msgs__rosidl_generator_c.so[0m
+[5.403s] [ 26%] Built target base_msgs__rosidl_generator_c
+[5.411s] [ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.411s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[5.411s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.411s] [ 29%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.413s] [ 30%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.413s] [ 31%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.057s] [ 32%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/local_speeds__type_support.cpp.o[0m
+[6.057s] [ 32%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/srv/global_path_service__type_support.cpp.o[0m
+[6.058s] [ 33%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/local_path_point__type_support.cpp.o[0m
+[6.058s] [ 34%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/referline__type_support.cpp.o[0m
+[6.058s] [ 34%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/local_path__type_support.cpp.o[0m
+[6.059s] [ 35%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/srv/pnc_map_service__type_support.cpp.o[0m
+[6.059s] [ 36%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/referline_point__type_support.cpp.o[0m
+[6.059s] [ 36%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/pnc_map__type_support.cpp.o[0m
+[6.059s] [ 37%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/local_speeds_point__type_support.cpp.o[0m
+[6.059s] [ 37%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/local_trajectory_point__type_support.cpp.o[0m
+[6.059s] [ 37%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/plot_info__type_support.cpp.o[0m
+[6.060s] [ 38%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/local_trajectory__type_support.cpp.o[0m
+[6.061s] [ 39%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_msgs/msg/obs_info__type_support.cpp.o[0m
+[6.126s] [ 40%] [32m[1mLinking CXX shared library libbase_msgs__rosidl_typesupport_c.so[0m
+[6.139s] [ 40%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/pnc_map__type_support.cpp.o[0m
+[6.139s] [ 41%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/referline_point__type_support.cpp.o[0m
+[6.139s] [ 42%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/srv/detail/pnc_map_service__type_support.cpp.o[0m
+[6.139s] [ 42%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/local_speeds__type_support.cpp.o[0m
+[6.139s] [ 42%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/srv/detail/global_path_service__type_support.cpp.o[0m
+[6.140s] [ 42%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/obs_info__type_support.cpp.o[0m
+[6.140s] [ 43%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/local_path__type_support.cpp.o[0m
+[6.140s] [ 43%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/local_path_point__type_support.cpp.o[0m
+[6.141s] [ 44%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/referline__type_support.cpp.o[0m
+[6.141s] [ 45%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/local_trajectory_point__type_support.cpp.o[0m
+[6.141s] [ 46%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/local_speeds_point__type_support.cpp.o[0m
+[6.142s] [ 47%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/local_trajectory__type_support.cpp.o[0m
+[6.142s] [ 48%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_msgs/msg/detail/plot_info__type_support.cpp.o[0m
+[6.177s] [ 48%] Built target base_msgs__rosidl_typesupport_c
+[6.403s] [ 48%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/referline_point__type_support.c.o[0m
+[6.403s] [ 48%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/srv/detail/global_path_service__type_support.c.o[0m
+[6.403s] [ 49%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/local_path_point__type_support.c.o[0m
+[6.403s] [ 50%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/referline__type_support.c.o[0m
+[6.406s] [ 51%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/local_trajectory__type_support.c.o[0m
+[6.412s] [ 51%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/local_trajectory_point__type_support.c.o[0m
+[6.412s] [ 52%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/pnc_map__type_support.c.o[0m
+[6.412s] [ 53%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/local_speeds_point__type_support.c.o[0m
+[6.413s] [ 54%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/local_speeds__type_support.c.o[0m
+[6.415s] [ 55%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/srv/detail/pnc_map_service__type_support.c.o[0m
+[6.419s] [ 55%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/local_path__type_support.c.o[0m
+[6.419s] [ 56%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/obs_info__type_support.c.o[0m
+[6.449s] [ 56%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_msgs/msg/detail/plot_info__type_support.c.o[0m
+[6.523s] [ 57%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/srv/pnc_map_service__type_support.cpp.o[0m
+[6.528s] [ 57%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/srv/global_path_service__type_support.cpp.o[0m
+[6.528s] [ 57%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/referline_point__type_support.cpp.o[0m
+[6.529s] [ 58%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/referline__type_support.cpp.o[0m
+[6.532s] [ 58%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/local_path_point__type_support.cpp.o[0m
+[6.532s] [ 59%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/pnc_map__type_support.cpp.o[0m
+[6.537s] [ 60%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/local_path__type_support.cpp.o[0m
+[6.538s] [ 61%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/local_speeds_point__type_support.cpp.o[0m
+[6.541s] [ 62%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/local_trajectory__type_support.cpp.o[0m
+[6.542s] [ 63%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/local_trajectory_point__type_support.cpp.o[0m
+[6.543s] [ 64%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/srv/detail/global_path_service__type_support_c.cpp.o[0m
+[6.548s] [ 64%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/local_speeds__type_support.cpp.o[0m
+[6.548s] [ 65%] [32m[1mLinking C shared library libbase_msgs__rosidl_typesupport_introspection_c.so[0m
+[6.549s] [ 66%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/referline_point__type_support_c.cpp.o[0m
+[6.550s] [ 67%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/plot_info__type_support.cpp.o[0m
+[6.558s] [ 68%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/srv/detail/pnc_map_service__type_support_c.cpp.o[0m
+[6.558s] [ 68%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/pnc_map__type_support_c.cpp.o[0m
+[6.558s] [ 68%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_msgs/msg/obs_info__type_support.cpp.o[0m
+[6.565s] [ 69%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/srv/detail/dds_fastrtps/global_path_service__type_support.cpp.o[0m
+[6.576s] [ 70%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/referline__type_support_c.cpp.o[0m
+[6.592s] [ 70%] Built target base_msgs__rosidl_typesupport_introspection_c
+[6.592s] [ 70%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/srv/detail/dds_fastrtps/pnc_map_service__type_support.cpp.o[0m
+[6.593s] [ 70%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/local_path_point__type_support_c.cpp.o[0m
+[6.605s] [ 71%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/local_path__type_support_c.cpp.o[0m
+[6.675s] [ 72%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/pnc_map__type_support.cpp.o[0m
+[6.705s] [ 73%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/referline_point__type_support.cpp.o[0m
+[6.728s] [ 73%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/referline__type_support.cpp.o[0m
+[6.734s] [ 73%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/local_speeds_point__type_support_c.cpp.o[0m
+[6.934s] [ 74%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/local_speeds__type_support_c.cpp.o[0m
+[6.943s] [ 75%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/local_path_point__type_support.cpp.o[0m
+[6.957s] [ 76%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/local_trajectory_point__type_support_c.cpp.o[0m
+[6.958s] [ 76%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/local_trajectory__type_support_c.cpp.o[0m
+[6.983s] [ 77%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/obs_info__type_support_c.cpp.o[0m
+[6.994s] [ 78%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/local_path__type_support.cpp.o[0m
+[7.005s] [ 78%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/local_speeds_point__type_support.cpp.o[0m
+[7.005s] [ 79%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/local_speeds__type_support.cpp.o[0m
+[7.039s] [ 80%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_msgs/msg/detail/plot_info__type_support_c.cpp.o[0m
+[7.114s] [ 81%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/local_trajectory_point__type_support.cpp.o[0m
+[7.134s] [ 81%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/local_trajectory__type_support.cpp.o[0m
+[7.223s] [ 82%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/obs_info__type_support.cpp.o[0m
+[7.262s] [ 82%] [32mBuilding CXX object CMakeFiles/base_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_msgs/msg/detail/dds_fastrtps/plot_info__type_support.cpp.o[0m
+[7.880s] [ 82%] [32m[1mLinking CXX shared library libbase_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[7.934s] [ 82%] Built target base_msgs__rosidl_typesupport_fastrtps_c
+[8.011s] [ 83%] [32m[1mLinking CXX shared library libbase_msgs__rosidl_typesupport_cpp.so[0m
+[8.069s] [ 83%] Built target base_msgs__rosidl_typesupport_cpp
+[8.081s] [ 84%] [32m[1mLinking CXX shared library libbase_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[8.140s] [ 84%] Built target base_msgs__rosidl_typesupport_introspection_cpp
+[8.310s] [ 85%] [32m[1mLinking CXX shared library libbase_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[8.364s] [ 85%] Built target base_msgs__rosidl_typesupport_fastrtps_cpp
+[8.379s] [ 85%] Built target base_msgs
+[8.396s] [ 86%] [34m[1mGenerating Python code for ROS interfaces[0m
+[9.673s] [ 86%] Built target base_msgs__py
+[9.691s] [ 86%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_local_path_point_s.c.o[0m
+[9.691s] [ 86%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_local_speeds_s.c.o[0m
+[9.692s] [ 87%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_referline_point_s.c.o[0m
+[9.692s] [ 88%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_local_trajectory_s.c.o[0m
+[9.692s] [ 88%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_obs_info_s.c.o[0m
+[9.693s] [ 91%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/srv/_pnc_map_service_s.c.o[0m
+[9.693s] [ 91%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_pnc_map_s.c.o[0m
+[9.693s] [ 91%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_plot_info_s.c.o[0m
+[9.693s] [ 91%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/srv/_global_path_service_s.c.o[0m
+[9.693s] [ 92%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_local_path_s.c.o[0m
+[9.693s] [ 93%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_referline_s.c.o[0m
+[9.693s] [ 94%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_local_speeds_point_s.c.o[0m
+[9.695s] [ 95%] [32mBuilding C object CMakeFiles/base_msgs__rosidl_generator_py.dir/rosidl_generator_py/base_msgs/msg/_local_trajectory_point_s.c.o[0m
+[9.908s] [ 96%] [32m[1mLinking C shared library libbase_msgs__rosidl_generator_py.so[0m
+[9.963s] [ 96%] Built target base_msgs__rosidl_generator_py
+[9.980s] [ 97%] [32mBuilding C object CMakeFiles/base_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/base_msgs/_base_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[9.982s] [ 97%] [32mBuilding C object CMakeFiles/base_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/base_msgs/_base_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[9.982s] [ 98%] [32mBuilding C object CMakeFiles/base_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/base_msgs/_base_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[10.200s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/base_msgs/base_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[10.201s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/base_msgs/base_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[10.201s] [100%] [32m[1mLinking C shared module rosidl_generator_py/base_msgs/base_msgs_s__rosidl_typesupport_c.so[0m
+[10.225s] [100%] Built target base_msgs_s__rosidl_typesupport_c
+[10.227s] [100%] Built target base_msgs_s__rosidl_typesupport_fastrtps_c
+[10.231s] [100%] Built target base_msgs_s__rosidl_typesupport_introspection_c
+[10.242s] Invoked command in '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs -- -j28 -l28
+[10.253s] Invoking command in '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs
+[10.260s] -- Install configuration: "Release"
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/rosidl_interfaces/base_msgs
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/GlobalPathService.json
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/PNCMapService.json
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PNCMap.json
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ReferlinePoint.json
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/Referline.json
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPathPoint.json
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPath.json
+[10.261s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeedsPoint.json
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeeds.json
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectoryPoint.json
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectory.json
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ObsInfo.json
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PlotInfo.json
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg
+[10.262s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/obs_info.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/plot_info.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/pnc_map.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory_point.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds_point.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline_point.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path_point.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_generator_c__visibility_control.h
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.c
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__functions.c
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__description.c
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__description.c
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__description.c
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__functions.c
+[10.263s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__struct.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__description.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__functions.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__description.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__functions.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__functions.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__struct.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__functions.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__struct.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__description.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__functions.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.h
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__functions.c
+[10.264s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__description.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__functions.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__struct.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__functions.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__functions.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__functions.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__functions.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__functions.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__struct.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__struct.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__description.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__description.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__functions.c
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__functions.h
+[10.265s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__struct.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__struct.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__struct.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__description.c
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__functions.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__functions.c
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__functions.c
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__functions.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__struct.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__description.c
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__functions.c
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__struct.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.c
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__functions.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/global_path_service.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/pnc_map_service.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__functions.h
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.c
+[10.266s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__functions.c
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__description.c
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__struct.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__functions.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__description.c
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__struct.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.c
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__functions.c
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/library_path.sh
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/library_path.dsv
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_generator_c.so
+[10.267s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_generator_c.so" to ""
+[10.267s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs
+[10.267s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg
+[10.267s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_fastrtps_c.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_fastrtps_c.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_fastrtps_c.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_fastrtps_c.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_fastrtps_c.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_fastrtps_c.h
+[10.267s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_fastrtps_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_fastrtps_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_fastrtps_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_fastrtps_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_fastrtps_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[10.268s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv
+[10.268s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_fastrtps_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_fastrtps_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_fastrtps_c.so
+[10.268s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[10.268s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs
+[10.268s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[10.268s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.c
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_introspection_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_introspection_c.h
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.c
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.c
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.c
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.c
+[10.268s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_introspection_c.h
+[10.269s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv
+[10.269s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.c
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_introspection_c.h
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_introspection_c.so
+[10.269s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_introspection_c.so" to ""
+[10.269s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_c.so
+[10.270s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_c.so" to ""
+[10.270s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs
+[10.270s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds_point.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline_point.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/plot_info.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path_point.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[10.270s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__struct.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__traits.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__traits.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__struct.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__builder.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__struct.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__builder.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.hpp
+[10.270s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__struct.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__builder.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__traits.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__traits.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__builder.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__struct.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__traits.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__builder.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__builder.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__builder.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__struct.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__builder.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__struct.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__struct.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__builder.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__traits.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__traits.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__struct.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__traits.hpp
+[10.271s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__struct.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__builder.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__traits.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__traits.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__builder.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__traits.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__struct.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/pnc_map.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory_point.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/obs_info.hpp
+[10.272s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/global_path_service.hpp
+[10.272s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__struct.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__traits.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__traits.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__builder.hpp
+[10.272s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__builder.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__struct.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/pnc_map_service.hpp
+[10.273s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs
+[10.273s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg
+[10.273s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/dds_fastrtps
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[10.273s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv
+[10.273s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_fastrtps_cpp.hpp
+[10.273s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/dds_fastrtps
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_fastrtps_cpp.hpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_fastrtps_cpp.so
+[10.274s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[10.274s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs
+[10.274s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg
+[10.274s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_introspection_cpp.hpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_introspection_cpp.hpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_introspection_cpp.hpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_introspection_cpp.hpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_introspection_cpp.hpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.cpp
+[10.274s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.cpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.cpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv
+[10.275s] -- Up-to-date: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.cpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.cpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_introspection_cpp.hpp
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_introspection_cpp.so
+[10.275s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_cpp.so
+[10.275s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_cpp.so" to ""
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/pythonpath.sh
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/pythonpath.dsv
+[10.275s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs-0.0.0-py3.12.egg-info
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/_base_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/_base_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/__init__.py
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_introspection_c.so
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_path.py
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_trajectory_point_s.c
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_path_s.c
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_pnc_map_s.c
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_trajectory.py
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/__init__.py
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_speeds_point_s.c
+[10.276s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_referline_point_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_referline.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_trajectory_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_referline_point.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_plot_info.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_speeds.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_speeds_point.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_obs_info_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_plot_info_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_trajectory_point.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_pnc_map.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_referline_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_path_point.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_path_point_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_speeds_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_obs_info.py
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_fastrtps_c.so
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/_base_msgs_s.ep.rosidl_typesupport_c.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/_global_path_service_s.c
+[10.277s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/__init__.py
+[10.278s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/_global_path_service.py
+[10.278s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/_pnc_map_service_s.c
+[10.278s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/_pnc_map_service.py
+[10.278s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_c.so
+[10.319s] Listing '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/__init__.py'...
+[10.319s] Listing '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/__init__.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_path.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_path_point.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_speeds.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_speeds_point.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_trajectory.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_local_trajectory_point.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_obs_info.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_plot_info.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_pnc_map.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_referline.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/msg/_referline_point.py'...
+[10.319s] Listing '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/__init__.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/_global_path_service.py'...
+[10.319s] Compiling '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/srv/_pnc_map_service.py'...
+[10.323s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_fastrtps_c.so
+[10.323s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_introspection_c.so
+[10.324s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_c.so
+[10.324s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/python3.12/site-packages/base_msgs/base_msgs_s__rosidl_typesupport_c.so" to ""
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_generator_py.so
+[10.324s] -- Set non-toolchain portion of runtime path of "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_generator_py.so" to ""
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/GlobalPathService.idl
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/PNCMapService.idl
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PNCMap.idl
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ReferlinePoint.idl
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/Referline.idl
+[10.324s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPathPoint.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPath.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeedsPoint.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeeds.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectoryPoint.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectory.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ObsInfo.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PlotInfo.idl
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/GlobalPathService.srv
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/PNCMapService.srv
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PNCMap.msg
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ReferlinePoint.msg
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/Referline.msg
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPathPoint.msg
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPath.msg
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeedsPoint.msg
+[10.325s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeeds.msg
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectoryPoint.msg
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectory.msg
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ObsInfo.msg
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PlotInfo.msg
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/package_run_dependencies/base_msgs
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/parent_prefix_path/base_msgs
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/ament_prefix_path.sh
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/ament_prefix_path.dsv
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/path.sh
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/path.dsv
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.bash
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.sh
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.zsh
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.dsv
+[10.326s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/package.dsv
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/packages/base_msgs
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_cExport.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_cExport-release.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cExport.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cExport.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cExport-release.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_cppExport.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[10.327s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cppExport.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cppExport-release.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_pyExport.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_pyExport-release.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/rosidl_cmake-extras.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgsConfig.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgsConfig-version.cmake
+[10.328s] -- Installing: /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/install/base_msgs/share/base_msgs/package.xml
+[10.330s] Invoked command in '/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/build/base_msgs

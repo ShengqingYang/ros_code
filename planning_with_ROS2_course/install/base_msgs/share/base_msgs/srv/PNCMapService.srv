@@ -1,0 +1,5 @@
+# Mapping service
+
+int32 map_type     # Request: Type of map
+---
+PNCMap pnc_map     # Response: Map

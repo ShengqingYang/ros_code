@@ -1,0 +1,6 @@
+# Global planning service
+
+int32 global_planner_type     # Request 1: Type of global planning
+PNCMap pnc_map                # Request 2: Map
+---
+nav_msgs/Path global_path     # Response: Global path

@@ -1,0 +1,5 @@
+{
+	"cmake.sourceDirectory": "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs",
+	"FPGA_verilog_ctags.choose": "external",
+	"FPGA_verilog_ctags.path": "/usr/bin"
+}

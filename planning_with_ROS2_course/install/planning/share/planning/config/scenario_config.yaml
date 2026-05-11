@@ -1,0 +1,3 @@
+scenario:      # Scenario
+  type: 0      # 0: trassieren 2: statische Umlenkung 3: Dynamische Umlenkung
+  obs_num: 3   # Anzahl der Hindernisse

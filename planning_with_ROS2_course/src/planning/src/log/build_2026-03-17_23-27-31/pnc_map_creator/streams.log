@@ -1,0 +1,18 @@
+[0.020s] Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/pnc_map_creator': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/pnc_map_creator -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/pnc_map_creator
+[0.456s] -- The C compiler identification is GNU 13.3.0
+[0.456s] -- The CXX compiler identification is GNU 13.3.0
+[0.456s] -- Detecting C compiler ABI info
+[0.456s] -- Detecting C compiler ABI info - done
+[0.456s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.456s] -- Detecting C compile features
+[0.457s] -- Detecting C compile features - done
+[0.457s] -- Detecting CXX compiler ABI info
+[0.466s] -- Detecting CXX compiler ABI info - done
+[0.483s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.483s] -- Detecting CXX compile features
+[0.485s] -- Detecting CXX compile features - done
+[0.486s] [31mCMake Error at CMakeLists.txt:38 (ament_target_dependencies):
+[0.486s]   Unknown CMake command "ament_target_dependencies".
+[0.487s] 
+[0.487s] [0m
+[0.487s] -- Configuring incomplete, errors occurred!

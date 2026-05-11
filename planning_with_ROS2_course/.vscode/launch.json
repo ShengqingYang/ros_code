@@ -1,0 +1,30 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "C/C++ Runner: Debug Session",
+			"type": "cppdbg",
+			"request": "launch",
+			"args": [
+				"--ros-args",
+				"-r",
+				"pnc_map_server:=/pnc_map_server",
+				"-r",
+				"global_path_server:=/global_path_server"
+			],
+			"stopAtEntry": false,
+			"externalConsole": false,
+			"cwd": "/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src",
+			"program": "/home/shengqing/Documents/ros_code/planning_with_ROS2_course/install/planning/lib/planning/planning_process",
+			"MIMode": "gdb",
+			"miDebuggerPath": "gdb",
+			"setupCommands": [
+				{
+					"description": "Enable pretty-printing for gdb",
+					"text": "-enable-pretty-printing",
+					"ignoreFailures": true
+				}
+			]
+		}
+	]
+}

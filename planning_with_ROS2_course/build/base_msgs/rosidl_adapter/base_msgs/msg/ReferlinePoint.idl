@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from base_msgs/msg/ReferlinePoint.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module base_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Reference line points")
+    struct ReferlinePoint {
+      @verbatim (language="comment", text=
+        "Position and navigation")
+      geometry_msgs::msg::PoseStamped pose;
+
+      @verbatim (language="comment", text=
+        "rs as projection points")
+      double rs;
+
+      @verbatim (language="comment", text=
+        "navigation angle as projection points")
+      double rtheta;
+
+      @verbatim (language="comment", text=
+        "curvature as projection points")
+      double rkappa;
+
+      @verbatim (language="comment", text=
+        "Derivative of curvature as projection point")
+      double rdkappa;
+    };
+  };
+};

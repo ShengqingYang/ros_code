@@ -1,0 +1,6 @@
+[0.027s] Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/pnc_map_creator': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/pnc_map_creator -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/pnc_map_creator
+[0.040s] [31mCMake Error at CMakeLists.txt:38 (ament_target_dependencies):
+[0.041s]   Unknown CMake command "ament_target_dependencies".
+[0.041s] 
+[0.041s] [0m
+[0.049s] -- Configuring incomplete, errors occurred!

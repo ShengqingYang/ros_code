@@ -1,0 +1,326 @@
+[0.071s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.071s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7b1fd6c87b60>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b1fd6dd02f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b1fd6dd02f0>>, mixin_verb=('build',))
+[0.098s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.098s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.098s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.098s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.098s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.098s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.098s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extensions ['ignore', 'ignore_ament_install']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extension 'ignore'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extension 'ignore_ament_install'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extensions ['colcon_pkg']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extension 'colcon_pkg'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extensions ['colcon_meta']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extension 'colcon_meta'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extensions ['ros']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extension 'ros'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extensions ['cmake', 'python']
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extension 'cmake'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(common) by extension 'python'
+[0.119s] DEBUG:colcon.colcon_core.package_identification:Package 'common' with type 'cmake' and name 'common'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extensions ['ignore', 'ignore_ament_install']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extension 'ignore'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extension 'ignore_ament_install'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extensions ['colcon_pkg']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extension 'colcon_pkg'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extensions ['colcon_meta']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extension 'colcon_meta'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extensions ['ros']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extension 'ros'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extensions ['cmake', 'python']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extension 'cmake'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(decision_center) by extension 'python'
+[0.120s] DEBUG:colcon.colcon_core.package_identification:Package 'decision_center' with type 'cmake' and name 'decision_center'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extension 'ignore'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extension 'ignore_ament_install'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extensions ['colcon_pkg']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extension 'colcon_pkg'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extensions ['colcon_meta']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extension 'colcon_meta'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extensions ['ros']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extension 'ros'
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extensions ['cmake', 'python']
+[0.120s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extension 'cmake'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(global_planner) by extension 'python'
+[0.121s] DEBUG:colcon.colcon_core.package_identification:Package 'global_planner' with type 'cmake' and name 'global_planner'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extension 'ignore'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extension 'ignore_ament_install'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extensions ['colcon_pkg']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extension 'colcon_pkg'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extensions ['colcon_meta']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extension 'colcon_meta'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extensions ['ros']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extension 'ros'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extensions ['cmake', 'python']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extension 'cmake'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(local_planner) by extension 'python'
+[0.122s] DEBUG:colcon.colcon_core.package_identification:Package 'local_planner' with type 'cmake' and name 'local_planner'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extensions ['ignore', 'ignore_ament_install']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extension 'ignore'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extension 'ignore_ament_install'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extensions ['colcon_pkg']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extension 'colcon_pkg'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extensions ['colcon_meta']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extension 'colcon_meta'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extensions ['ros']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extension 'ros'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extensions ['cmake', 'python']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extension 'cmake'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(move_cmd) by extension 'python'
+[0.123s] DEBUG:colcon.colcon_core.package_identification:Package 'move_cmd' with type 'cmake' and name 'move_cmd'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extension 'ignore_ament_install'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extensions ['colcon_pkg']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extension 'colcon_pkg'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extensions ['colcon_meta']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extension 'colcon_meta'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extensions ['ros']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extension 'ros'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extensions ['cmake', 'python']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extension 'cmake'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(planning_process) by extension 'python'
+[0.124s] DEBUG:colcon.colcon_core.package_identification:Package 'planning_process' with type 'cmake' and name 'planning_process'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extension 'ignore'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extension 'ignore_ament_install'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extensions ['colcon_pkg']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extension 'colcon_pkg'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extensions ['colcon_meta']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extension 'colcon_meta'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extensions ['ros']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extension 'ros'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extensions ['cmake', 'python']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extension 'cmake'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(pnc_map_creator) by extension 'python'
+[0.125s] DEBUG:colcon.colcon_core.package_identification:Package 'pnc_map_creator' with type 'cmake' and name 'pnc_map_creator'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extensions ['ignore', 'ignore_ament_install']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extension 'ignore'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extension 'ignore_ament_install'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extensions ['colcon_pkg']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extension 'colcon_pkg'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extensions ['colcon_meta']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extension 'colcon_meta'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extensions ['ros']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extension 'ros'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extensions ['cmake', 'python']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extension 'cmake'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(reference_line) by extension 'python'
+[0.126s] DEBUG:colcon.colcon_core.package_identification:Package 'reference_line' with type 'cmake' and name 'reference_line'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extension 'ignore'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extension 'ignore_ament_install'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extensions ['colcon_pkg']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extension 'colcon_pkg'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extensions ['colcon_meta']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extension 'colcon_meta'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extensions ['ros']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extension 'ros'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extensions ['cmake', 'python']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extension 'cmake'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(test) by extension 'python'
+[0.126s] DEBUG:colcon.colcon_core.package_identification:Package 'test' with type 'cmake' and name 'test'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extension 'ros'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extensions ['cmake', 'python']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(vehicle_info) by extension 'python'
+[0.127s] DEBUG:colcon.colcon_core.package_identification:Package 'vehicle_info' with type 'cmake' and name 'vehicle_info'
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.140s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/shengqing/Documents/ros_code/planning_with_ROS2_course/install
+[0.141s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 290 installed packages in /opt/ros/jazzy
+[0.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'cmake_args' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'cmake_target' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'cmake_clean_first' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'cmake_force_configure' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'ament_cmake_args' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.167s] DEBUG:colcon.colcon_core.verb:Building package 'common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/common', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/common', 'symlink_install': False, 'test_result_base': None}
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'cmake_args' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'cmake_target' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'cmake_clean_cache' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'cmake_clean_first' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'cmake_force_configure' from command line to 'False'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'ament_cmake_args' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'catkin_cmake_args' from command line to 'None'
+[0.167s] Level 5:colcon.colcon_core.verb:set package 'decision_center' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.167s] DEBUG:colcon.colcon_core.verb:Building package 'decision_center' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/decision_center', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/decision_center', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/decision_center', 'symlink_install': False, 'test_result_base': None}
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'cmake_target' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'global_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.168s] DEBUG:colcon.colcon_core.verb:Building package 'global_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/global_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/global_planner', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/global_planner', 'symlink_install': False, 'test_result_base': None}
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'cmake_target' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'local_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.168s] DEBUG:colcon.colcon_core.verb:Building package 'local_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/local_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/local_planner', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/local_planner', 'symlink_install': False, 'test_result_base': None}
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'cmake_target' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'cmake_clean_cache' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'cmake_clean_first' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'cmake_force_configure' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'ament_cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'catkin_cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'move_cmd' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.168s] DEBUG:colcon.colcon_core.verb:Building package 'move_cmd' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/move_cmd', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/move_cmd', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/move_cmd', 'symlink_install': False, 'test_result_base': None}
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'cmake_target' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'cmake_clean_cache' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'cmake_clean_first' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'cmake_force_configure' from command line to 'False'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'ament_cmake_args' from command line to 'None'
+[0.168s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'catkin_cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'planning_process' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.169s] DEBUG:colcon.colcon_core.verb:Building package 'planning_process' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/planning_process', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/planning_process', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/planning_process', 'symlink_install': False, 'test_result_base': None}
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'cmake_target' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'cmake_clean_first' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'cmake_force_configure' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'ament_cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'pnc_map_creator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.169s] DEBUG:colcon.colcon_core.verb:Building package 'pnc_map_creator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/pnc_map_creator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/pnc_map_creator', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/pnc_map_creator', 'symlink_install': False, 'test_result_base': None}
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'cmake_target' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'cmake_clean_cache' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'cmake_clean_first' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'cmake_force_configure' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'ament_cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'catkin_cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'reference_line' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.169s] DEBUG:colcon.colcon_core.verb:Building package 'reference_line' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/reference_line', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/reference_line', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/reference_line', 'symlink_install': False, 'test_result_base': None}
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'cmake_target' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'cmake_clean_cache' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'cmake_clean_first' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'cmake_force_configure' from command line to 'False'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'ament_cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'catkin_cmake_args' from command line to 'None'
+[0.169s] Level 5:colcon.colcon_core.verb:set package 'test' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.169s] DEBUG:colcon.colcon_core.verb:Building package 'test' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/test', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/test', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/test', 'symlink_install': False, 'test_result_base': None}
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'cmake_args' from command line to 'None'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'cmake_target' from command line to 'None'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'cmake_clean_cache' from command line to 'False'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'cmake_clean_first' from command line to 'False'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'cmake_force_configure' from command line to 'False'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'ament_cmake_args' from command line to 'None'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'catkin_cmake_args' from command line to 'None'
+[0.170s] Level 5:colcon.colcon_core.verb:set package 'vehicle_info' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.170s] DEBUG:colcon.colcon_core.verb:Building package 'vehicle_info' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/vehicle_info', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/vehicle_info', 'merge_install': False, 'path': '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/vehicle_info', 'symlink_install': False, 'test_result_base': None}
+[0.170s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.171s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.172s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/common'
+[0.173s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.174s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.174s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.176s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/decision_center'
+[0.176s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.176s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.179s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/global_planner'
+[0.179s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.179s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.181s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/local_planner'
+[0.181s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.181s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.183s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/move_cmd'
+[0.183s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.183s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.186s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/planning_process'
+[0.186s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.186s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.188s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/pnc_map_creator'
+[0.188s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.188s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.190s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/reference_line'
+[0.190s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.190s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.195s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/common': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/common -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/common
+[0.197s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/decision_center': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/decision_center -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/decision_center
+[0.199s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/global_planner': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/global_planner -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/global_planner
+[0.201s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/local_planner': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/local_planner -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/local_planner
+[0.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/move_cmd': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/move_cmd -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/move_cmd
+[0.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/planning_process': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/planning_process -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/planning_process
+[0.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/pnc_map_creator': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/pnc_map_creator -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/pnc_map_creator
+[0.217s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/reference_line': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/reference_line -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/reference_line
+[0.647s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/common' returned '1': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/common -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/common
+[0.766s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.767s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.767s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[0.767s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.772s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.772s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.772s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.786s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.786s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/local_setup.ps1'
+[0.787s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/_local_setup_util_ps1.py'
+[0.787s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/setup.ps1'
+[0.788s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/local_setup.sh'
+[0.788s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/_local_setup_util_sh.py'
+[0.789s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/setup.sh'
+[0.789s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/local_setup.bash'
+[0.790s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/setup.bash'
+[0.790s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/local_setup.zsh'
+[0.791s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/setup.zsh'

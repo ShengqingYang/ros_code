@@ -1,0 +1,45 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from base_msgs/msg/LocalPathPoint.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module base_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Local path points")
+    struct LocalPathPoint {
+      geometry_msgs::msg::PoseStamped pose;
+
+      double s;
+
+      double l;
+
+      double ds_dt;
+
+      double dl_ds;
+
+      double dl_dt;
+
+      double dds_dt;
+
+      double ddl_ds;
+
+      double ddl_dt;
+
+      double theta;
+
+      double kappa;
+
+      double dkappa;
+
+      double rs;
+
+      double rtheta;
+
+      double rkappa;
+
+      double rdkappa;
+    };
+  };
+};

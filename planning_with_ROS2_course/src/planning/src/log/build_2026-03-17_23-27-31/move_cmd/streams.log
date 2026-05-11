@@ -1,0 +1,18 @@
+[0.024s] Invoking command in '/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/build/move_cmd': CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/move_cmd -DCMAKE_INSTALL_PREFIX=/home/shengqing/Documents/ros_code/planning_with_ROS2_course/src/planning/src/install/move_cmd
+[0.088s] -- The C compiler identification is GNU 13.3.0
+[0.165s] -- The CXX compiler identification is GNU 13.3.0
+[0.178s] -- Detecting C compiler ABI info
+[0.272s] -- Detecting C compiler ABI info - done
+[0.280s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.280s] -- Detecting C compile features
+[0.282s] -- Detecting C compile features - done
+[0.292s] -- Detecting CXX compiler ABI info
+[0.499s] -- Detecting CXX compiler ABI info - done
+[0.511s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.511s] -- Detecting CXX compile features
+[0.513s] -- Detecting CXX compile features - done
+[0.516s] [31mCMake Error at CMakeLists.txt:29 (ament_target_dependencies):
+[0.516s]   Unknown CMake command "ament_target_dependencies".
+[0.516s] 
+[0.516s] [0m
+[0.516s] -- Configuring incomplete, errors occurred!

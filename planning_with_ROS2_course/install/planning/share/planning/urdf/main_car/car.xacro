@@ -1,0 +1,10 @@
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="main_car">
+	<!-- PI -->
+	<xacro:property name="PI" value="3.141592653589793" />
+
+	<!-- Containing children files -->
+	<xacro:include filename="car_base.xacro"/>
+	<xacro:include filename="car_camera.xacro"/>
+	<xacro:include filename="car_radar.xacro"/>
+
+</robot>

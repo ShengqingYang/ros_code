@@ -1,0 +1,18 @@
+{
+  "package_name": "base_msgs",
+  "non_idl_tuples": [
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:srv/GlobalPathService.srv",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:srv/PNCMapService.srv",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/PNCMap.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/ReferlinePoint.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/Referline.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/LocalPathPoint.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/LocalPath.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/LocalSpeedsPoint.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/LocalSpeeds.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/LocalTrajectoryPoint.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/LocalTrajectory.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/ObsInfo.msg",
+    "/home/shengqing/Documents/CommonCodes/ros_code/planning_with_ROS2_course/src/base_msgs:msg/PlotInfo.msg"
+  ]
+}
